@@ -2,8 +2,6 @@
 
 Backend Developer and 4th-year IT student focused on scale, system design, and getting architectural decisions right.
 
-[Portfolio](https://priyank-moradiya.vercel.app/) · [KDE Invent](https://invent.kde.org/priyankm) · [GNOME GitLab](https://gitlab.gnome.org/priyankm) · [LinkedIn](https://linkedin.com/in/priyankmoradiya) · [X](https://x.com/priyank_M73) · [Instagram](https://instagram.com/priyank_.15) · [Email](mailto:priyankmoradia34@gmail.com)
-
 ## About Me
 
 Most of what you'll find here is backend work in Node.js and Python — REST APIs, data pipelines, real-time systems, and whatever I was trying to figure out at the time. No repo here is a finished product. They're snapshots of where my understanding was when I built them, and some of them are under refinement as I learn new concepts or come across tools or services to improve the features.
@@ -38,4 +36,9 @@ Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GN
 
 ## Let's Connect
 
-Feel free to connect with me or explore my work across [GitHub](https://github.com/Priyankm23), [KDE Invent](https://invent.kde.org/priyankm), and [GNOME GitLab](https://gitlab.gnome.org/priyankm). Always open to learning, collaborating, and building impactful projects.
+- **Portfolio:** [priyank-moradiya.vercel.app](https://priyank-moradiya.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/priyankmoradiya](https://linkedin.com/in/priyankmoradiya)
+- **KDE Invent:** [invent.kde.org/priyankm](https://invent.kde.org/priyankm)
+- **X:** [@priyank_M73](https://x.com/priyank_M73)
+- **Instagram:** [@priyank_.15](https://instagram.com/priyank_.15)
+- **Email:** [priyankmoradia34@gmail.com](mailto:priyankmoradia34@gmail.com)

@@ -6,10 +6,6 @@ Backend Developer and 4th-year IT student focused on scale, system design, and g
 
 Most of what you'll find here is backend work in Node.js and Python — REST APIs, data pipelines, real-time systems, and whatever I was trying to figure out at the time. No repo here is a finished product. They're snapshots of where my understanding was when I built them, and some of them are under refinement as I learn new concepts or come across tools or services to improve the features.
 
-> **Current Phase:** Trying to become good enough at backend systems that the tools don't matter more than the thinking. In a time when AI can generate code faster than I can type it, I'm less interested in knowing syntax and more interested in understanding *why* a system is designed the way it is — because that part is harder to automate.
->
-> Still figuring it out. But that's the direction.
-
 ## Open Source (GitLab — KDE & GNOME)
 
 Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GNOME's GitLab instances:
@@ -36,4 +32,4 @@ Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GN
 
 ## Let's Connect
 
-Feel free to connect with me or explore my work across [GitHub](https://github.com/Priyankm23), [KDE Invent](https://invent.kde.org/priyankm), and [GNOME GitLab](https://gitlab.gnome.org/priyankm). Always open to learning, collaborating, and building impactful projects.
+Feel free to connect with me through my [email](priyankmoradiya41@gmail.com) / [x](https://x.com/priyank_M73) or explore my work across [GitHub](https://github.com/Priyankm23), [KDE Invent](https://invent.kde.org/priyankm), and [GNOME GitLab](https://gitlab.gnome.org/priyankm). Always open to learning, collaborating, and building impactful projects.

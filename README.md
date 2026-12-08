@@ -10,7 +10,7 @@ Most of what you'll find here is backend work in Node.js and Python — REST API
 
 Still figuring it out. But that's the direction.
 
----
+
 
 My Portfolio - [Visit Here](https://priyank-moradiya.vercel.app/)
 
@@ -20,13 +20,13 @@ My Portfolio - [Visit Here](https://priyank-moradiya.vercel.app/)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/priyank_M73)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyankmoradia34@gmail.com)
 
----
+
 
 ## Tech Stack
 
 [![](https://skillicons.dev/icons?i=js,ts,py,nodejs,express,fastapi,postgres,mongodb,redis,prisma,docker,rabbitmq,vercel,git,postman)](https://skillicons.dev) ![Socket.io](https://img.shields.io/badge/-%20-010101?style=for-the-badge&logo=socket.io&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge&logoColor=white) ![Render](https://img.shields.io/badge/-%20-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
----
+
 
 ## Open Source (GitLab — KDE & GNOME)
 Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GNOME's GitLab instances:
@@ -35,7 +35,7 @@ Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GN
 - **[GNOME Maps](https://gitlab.gnome.org/GNOME/gnome-maps)** (`GJS`, `GTK`) — GNOME's desktop map and navigation application. Contributing patches and improvements upstream on GNOME GitLab.
   - GNOME GitLab: [gitlab.gnome.org/priyankm](https://gitlab.gnome.org/priyankm)
 
----
+
 
 ## Let's Connect
 

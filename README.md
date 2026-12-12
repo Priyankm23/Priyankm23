@@ -28,15 +28,6 @@ My Portfolio - [Visit Here](https://priyank-moradiya.vercel.app/)
 
 
 
-## Open Source (GitLab — KDE & GNOME)
-Beyond GitHub, I contribute to desktop open-source projects hosted on KDE and GNOME's GitLab instances:
-- **[KDE LabPlot](https://invent.kde.org/education/labplot)** (`C++`, `Qt`) — Scientific plotting and data analysis suite. Contributing through **Season of KDE** to implement dot plot visualizations, alongside fixes in data ingestion and spreadsheet handling (such as standalone CR `\r` line-ending support in `AsciiFilter`).
-  - KDE Invent: [invent.kde.org/priyankm](https://invent.kde.org/priyankm)
-- **[GNOME Maps](https://gitlab.gnome.org/GNOME/gnome-maps)** (`GJS`, `GTK`) — GNOME's desktop map and navigation application. Contributing patches and improvements upstream on GNOME GitLab.
-  - GNOME GitLab: [gitlab.gnome.org/priyankm](https://gitlab.gnome.org/priyankm)
-
-
-
 ## Let's Connect
 
 Feel free to connect with me or explore some of my work here on GitHub.
